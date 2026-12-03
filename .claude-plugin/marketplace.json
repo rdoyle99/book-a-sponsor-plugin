@@ -13,7 +13,7 @@
       "name": "book-a-sponsor",
       "source": "./",
       "description": "Find the brands that sponsor newsletters like yours, see where and when their ads ran, and check what newsletters charge for a sponsor slot.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "Sales.co",
         "email": "hello@sponsorradar.co"

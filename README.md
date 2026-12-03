@@ -1,6 +1,6 @@
 # Book a Sponsor plugin
 
-Newsletter sponsor data for AI agents (Claude, ChatGPT, Cursor, Grok Build): which brands sponsor newsletters like yours, which brands sponsor newsletters by topic, and what newsletters charge for a sponsor slot.
+Newsletter sponsor data for AI agents (Claude, ChatGPT, Cursor, Grok Build): which brands sponsor newsletters like yours, which brands sponsor newsletters by topic, what newsletters charge for a sponsor slot, and, for brands, which newsletters, YouTube channels and podcasts to sponsor.
 
 This plugin connects your agent to the Book a Sponsor MCP server at `https://bookasponsor.com/mcp` (streamable HTTP, no sign-in) and adds a skill that tells the agent which tool to use.
 
@@ -11,13 +11,15 @@ This plugin connects your agent to the Book a Sponsor MCP server at `https://boo
 | `get_sponsor_scan` | Reads back a scan that was still running |
 | `list_brands_sponsoring_newsletters` | Brands seen in the most newsletters in the last 12 months, overall or by topic |
 | `get_newsletter_sponsorship_rates` | Median price newsletters list for the main sponsor slot, by list size |
+| `find_creators_to_sponsor` | For brands: newsletters, YouTube channels and podcasts seen running paid sponsorships in the last 90 days, by topic, channel or past sponsor, with their recent sponsors and media kit links |
 
-Results name brands, never people or email addresses.
+Results name brands and creators, never people's contact details or email addresses.
 
 ## Try it
 - "Which brands might sponsor my newsletter, yourname.substack.com?"
 - "What brands sponsor AI newsletters?"
 - "What should I charge for a sponsor slot at 12,000 subscribers?"
+- "Which AI podcasts should we sponsor?" or "Which newsletters has Linear sponsored?"
 
 ## Install
 - **Claude Code:** this repo is a plugin marketplace. Install the plugin (MCP server + skill) with:
