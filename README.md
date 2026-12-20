@@ -1,5 +1,7 @@
 # Book a Sponsor plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rdoyle99-book-a-sponsor-plugin-9dbc285e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rdoyle99-book-a-sponsor-plugin-9dbc285e)
+
 Newsletter sponsor data for AI agents (Claude, ChatGPT, Cursor, Grok Build): which brands sponsor newsletters like yours, which brands sponsor newsletters by topic, what newsletters charge for a sponsor slot, and, for brands, which newsletters, YouTube channels and podcasts to sponsor.
 
 This plugin connects your agent to the Book a Sponsor MCP server at `https://bookasponsor.com/mcp` (streamable HTTP, no sign-in) and adds a skill that tells the agent which tool to use.
